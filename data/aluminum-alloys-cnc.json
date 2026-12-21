@@ -1,0 +1,60 @@
+{
+  "reference": "https://apexalucnc.com/materials/",
+  "standards": ["ASTM B209", "ASTM B221", "EN AW", "MIL-A-8625"],
+  "alloys": [
+    {
+      "grade": "6061-T6",
+      "density_g_cm3": 2.70,
+      "yield_strength_mpa": 276,
+      "thermal_conductivity_w_mk": 167,
+      "machinability": "Excellent",
+      "anodizing_quality": "Excellent (Type II & III)",
+      "typical_applications": ["Anodized EMI enclosures", "Liquid cooling cold plates", "Heatsinks", "Brackets", "General CNC prototypes"]
+    },
+    {
+      "grade": "7075-T6",
+      "density_g_cm3": 2.81,
+      "yield_strength_mpa": 503,
+      "thermal_conductivity_w_mk": 130,
+      "machinability": "Very Good",
+      "anodizing_quality": "Good (slight warm tint vs 6061)",
+      "typical_applications": ["Robotics actuator housings", "UAV drone hubs", "High-load structural components", "Motorsport linkages"]
+    },
+    {
+      "grade": "EN AW-6082-T6",
+      "density_g_cm3": 2.70,
+      "yield_strength_mpa": 260,
+      "thermal_conductivity_w_mk": 170,
+      "machinability": "Very Good",
+      "anodizing_quality": "Excellent",
+      "typical_applications": ["European structural standard alternative to 6061-T6", "Machinery frames", "Industrial fixtures"]
+    },
+    {
+      "grade": "5052-H32",
+      "density_g_cm3": 2.68,
+      "yield_strength_mpa": 193,
+      "thermal_conductivity_w_mk": 138,
+      "machinability": "Good",
+      "anodizing_quality": "Very Good",
+      "typical_applications": ["Marine housings", "Corrosion-resistant plates & covers"]
+    },
+    {
+      "grade": "2024-T351",
+      "density_g_cm3": 2.78,
+      "yield_strength_mpa": 324,
+      "thermal_conductivity_w_mk": 121,
+      "machinability": "Good",
+      "anodizing_quality": "Fair (protective finish recommended)",
+      "typical_applications": ["High-fatigue shafts", "Precision aerospace fittings"]
+    },
+    {
+      "grade": "MIC-6 Cast Plate",
+      "density_g_cm3": 2.72,
+      "yield_strength_mpa": 105,
+      "thermal_conductivity_w_mk": 142,
+      "machinability": "Excellent (stress-relieved)",
+      "anodizing_quality": "Functional",
+      "typical_applications": ["Ultra-flat vacuum plates", "Fixture baseplates", "Optical breadboards"]
+    }
+  ]
+}
