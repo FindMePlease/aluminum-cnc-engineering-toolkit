@@ -1,0 +1,73 @@
+{
+  "title": "Global Aluminum Alloy Cross-Reference for CNC Machining (US / EU / Japan / China)",
+  "updated": "2026-12-21",
+  "source": "https://apexalucnc.com/resources/aluminum-alloy-cross-reference/",
+  "alloys": [
+    {
+      "us_aa": "6061-T6",
+      "eu_en_aw": "EN AW-6061 / 3.3211",
+      "jp_jis": "A6061",
+      "cn_gb": "6061 (LD30)",
+      "density_g_cm3": 2.70,
+      "yield_mpa": 276,
+      "thermal_w_mk": 167,
+      "anodize_rating": "Excellent (Type II & III)",
+      "primary_use": "6061 aluminum bar/plate CNC enclosures, liquid cooling cold plates, heatsinks, brackets"
+    },
+    {
+      "us_aa": "7075-T6",
+      "eu_en_aw": "EN AW-7075 / 3.4365",
+      "jp_jis": "A7075",
+      "cn_gb": "7075 (LC4)",
+      "density_g_cm3": 2.81,
+      "yield_mpa": 503,
+      "thermal_w_mk": 130,
+      "anodize_rating": "Good (slight warm tint)",
+      "primary_use": "High-strength robotics actuators, UAV drone hubs, aerospace & motorsport structural parts"
+    },
+    {
+      "us_aa": "2024-T351",
+      "eu_en_aw": "EN AW-2024 / 3.1355",
+      "jp_jis": "A2024",
+      "cn_gb": "2024 (LY12)",
+      "density_g_cm3": 2.78,
+      "yield_mpa": 324,
+      "thermal_w_mk": 121,
+      "anodize_rating": "Fair (protective chromate/anodize advised)",
+      "primary_use": "High-fatigue shafts, precision fittings, aerospace tension hardware"
+    },
+    {
+      "us_aa": "6082-T6",
+      "eu_en_aw": "EN AW-6082 / 3.2315",
+      "jp_jis": "A6082 (6061 equiv.)",
+      "cn_gb": "6082",
+      "density_g_cm3": 2.70,
+      "yield_mpa": 260,
+      "thermal_w_mk": 170,
+      "anodize_rating": "Excellent",
+      "primary_use": "European industrial machinery standard equivalent to 6061-T6"
+    },
+    {
+      "us_aa": "6063-T5 / T6",
+      "eu_en_aw": "EN AW-6063 / 3.3206",
+      "jp_jis": "A6063",
+      "cn_gb": "6063 (LD31)",
+      "density_g_cm3": 2.70,
+      "yield_mpa": 214,
+      "thermal_w_mk": 200,
+      "anodize_rating": "Best Cosmetic Finish",
+      "primary_use": "Extruded aluminum heatsinks, architectural profiles, high-thermal-conductivity fins"
+    },
+    {
+      "us_aa": "5052-H32",
+      "eu_en_aw": "EN AW-5052 / 3.3523",
+      "jp_jis": "A5052",
+      "cn_gb": "5052 (LF2)",
+      "density_g_cm3": 2.68,
+      "yield_mpa": 193,
+      "thermal_w_mk": 138,
+      "anodize_rating": "Very Good",
+      "primary_use": "Marine & corrosion-resistant enclosures, sheet-and-CNC hybrid covers"
+    }
+  ]
+}

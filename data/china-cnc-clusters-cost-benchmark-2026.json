@@ -1,0 +1,55 @@
+{
+  "title": "2026 China CNC Machining Clusters & Global Cost Benchmark",
+  "updated": "2026-12-21",
+  "source": "https://apexalucnc.com/resources/china-cnc-clusters-cost-tariff-2026/",
+  "clusters": [
+    {
+      "city": "Foshan (Nanhai / Shunde), Guangdong",
+      "core_specialty": "China's premier aluminum extrusion, billet supply & MIL-A-8625 anodizing hub",
+      "best_for": "6061/7075 aluminum CNC enclosures, liquid cooling cold plates, bead-blasted anodized parts, low-to-medium volume",
+      "typical_moq": "1 - 5,000+ pcs",
+      "typical_lead_time_days": "3 - 7 business days"
+    },
+    {
+      "city": "Dongguan (Chang'an / Dalang), Guangdong",
+      "core_specialty": "High-density 3C electronics, automation & precision CNC milling/turning cluster",
+      "best_for": "Multi-axis 3C components, automation fixtures, plastic CNC machining (POM/ABS/PEEK)",
+      "typical_moq": "1 - 10,000+ pcs",
+      "typical_lead_time_days": "4 - 10 business days"
+    },
+    {
+      "city": "Shenzhen, Guangdong",
+      "core_specialty": "Rapid hardware prototyping, UAV/drone & robotics R&D ecosystem",
+      "best_for": "Urgent 1-20 pc engineering prototypes, complex assemblies, electronics-mechanical integration",
+      "typical_moq": "1 - 500 pcs",
+      "typical_lead_time_days": "3 - 6 business days"
+    },
+    {
+      "city": "Suzhou / Kunshan, Jiangsu",
+      "core_specialty": "Automotive, semiconductor & Swiss-type turn-mill precision machining",
+      "best_for": "High-volume automotive (IATF 16949), semiconductor equipment parts, precision turned shafts",
+      "typical_moq": "100 - 50,000+ pcs",
+      "typical_lead_time_days": "10 - 21 business days"
+    },
+    {
+      "city": "Ningbo, Zhejiang",
+      "core_specialty": "Aluminum die casting + secondary CNC finish machining",
+      "best_for": "High-volume cast aluminum housings requiring post-CNC flatness and tapping",
+      "typical_moq": "500 - 50,000+ pcs",
+      "typical_lead_time_days": "15 - 30 business days (plus tooling)"
+    }
+  ],
+  "cost_benchmark_usd_per_hour": {
+    "china_prd_3axis_aluminum": "18 - 30 USD/hr",
+    "china_prd_5axis_aluminum": "35 - 60 USD/hr",
+    "us_domestic_3axis_aluminum": "75 - 125 USD/hr",
+    "us_domestic_5axis_aluminum": "130 - 220 USD/hr",
+    "eu_western_3axis_aluminum": "65 - 110 EUR/hr",
+    "eu_western_5axis_aluminum": "110 - 185 EUR/hr"
+  },
+  "trade_compliance_2026": {
+    "us_tariffs": "Base MFN (0-3.5%) + Section 301 (typically 25%) + Section 232 aluminum/derivative duties; $800 de minimis eliminated for CN/HK; MTR with country of smelt & cast required.",
+    "eu_tariffs": "Standard MFN duty (~2-6%); EU CBAM definitive phase started Jan 1, 2026 with a 50 metric tons/year importer exemption threshold (most small/medium CNC parts buyers are exempt).",
+    "uk_au_ca_sg_jp": "Generally low MFN tariffs (0-5%) on finished custom CNC machined aluminum parts."
+  }
+}

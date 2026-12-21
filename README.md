@@ -13,8 +13,12 @@ Open-source machine-readable datasets, zero-dependency Python & Node.js engineer
 
 | File | Description |
 | :--- | :--- |
-| [`data/iso-2768-tolerances.json`](data/iso-2768-tolerances.json) | Complete machine-readable ISO 2768-1 (`f, m, c, v`) & ISO 2768-2 (`H, K, L`) tolerance tables |
+| [`data/iso-2768-tolerances.json`](data/iso-2768-tolerances.json) | Complete machine-readable ISO 2768-1 / DIN 2768 (`f, m, c, v`) & ISO 2768-2 (`H, K, L`) tolerance tables |
 | [`data/aluminum-alloys-cnc.json`](data/aluminum-alloys-cnc.json) | Mechanical, thermal, machinability, and anodizing comparison for 6061-T6, 7075-T6, 6082-T6, 5052, 2024, MIC-6 |
+| [`data/global-aluminum-alloy-cross-reference.json`](data/global-aluminum-alloy-cross-reference.json) | US (AA) / EU (EN AW) / Japan (JIS) / China (GB) aluminum alloy cross-reference dataset |
+| [`data/china-cnc-clusters-cost-benchmark-2026.json`](data/china-cnc-clusters-cost-benchmark-2026.json) | China CNC manufacturing clusters (Foshan, Dongguan, Shenzhen, Suzhou, Ningbo), hourly cost & 2026 tariff benchmark |
+| [`reports/LIQUID_COOLING_PLATE_AND_HEATSINK_CNC_GUIDE.md`](reports/LIQUID_COOLING_PLATE_AND_HEATSINK_CNC_GUIDE.md) | Aluminum liquid cooling plate & heatsink CNC guide (Copper vs Aluminum, Extruded vs CNC) |
+| [`reports/2026_CHINA_CNC_CLUSTERS_COST_AND_TARIFF_REPORT.md`](reports/2026_CHINA_CNC_CLUSTERS_COST_AND_TARIFF_REPORT.md) | 2026 China CNC clusters, cost benchmark, plastic CNC BOMs & US 232/301 / EU CBAM guide |
 | [`calculators/cnc_calc.mjs`](calculators/cnc_calc.mjs) | Zero-dependency Node.js ES module + CLI for ISO 2768 lookup, billet/part weight, and anodizing bore shrinkage |
 | [`calculators/cnc_calc.py`](calculators/cnc_calc.py) | Zero-dependency Python 3 module + CLI with identical engineering formulas |
 | [`guides/ALUMINUM_CNC_DFM_CHECKLIST.md`](guides/ALUMINUM_CNC_DFM_CHECKLIST.md) | 8-point Aluminum CNC DFM checklist for robotics, liquid cold plates, and anodized EMI enclosures |
