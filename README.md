@@ -1,11 +1,27 @@
-# Aluminum CNC Engineering Toolkit (`ISO 2768-mK` · `6061/7075` · `MIL-A-8625 Anodizing` · `DFM`)
+# Aluminum CNC Engineering Toolkit & AI Agent DFM Skill (`SKILL.md` · `CadQuery` · `ISO 2768-mK` · `MIL-A-8625` · `AI Liquid Cooling`)
 
-Open-source machine-readable datasets, zero-dependency Python & Node.js engineering calculators, and practical DFM checklists for **custom aluminum CNC machining** (6061-T6, 7075-T6, EN AW-6082, 5052, 2024, liquid cooling cold plates, and anodized enclosures).
+Open-source **AI Agent Skill (`SKILL.md`)**, **CadQuery parametric DFM checker**, machine-readable engineering datasets, zero-dependency Python/Node.js calculators, and 2026 failure-mode guides for **custom aluminum CNC machining** (6061-T6, 7075-T6, EN AW-6082, 5052, 2024, **AI server liquid cooling cold plates**, and **Type II / Type III hardcoat anodized enclosures**).
 
-> **Interactive Browser Calculators:**
+Built to plug straight into **Claude Code, Cursor, Codex, TypingMind, and CadQuery text-to-CAD workflows** — catching real shop-floor traps before parts go to quoting or scrap.
+
+> **Interactive Browser Calculators & Guides:**
 > - [ISO 2768-mK Tolerance Calculator & Chart](https://apexalucnc.com/tools/iso-2768-tolerance-calculator/)
 > - [Aluminum CNC Weight & Anodizing Bore Allowance Calculator](https://apexalucnc.com/tools/aluminum-weight-anodizing-calculator/)
-> - Maintained by **[ApexAlu CNC](https://apexalucnc.com)** — Direct Custom Aluminum CNC Machining in Foshan, China (`±0.02 mm`, No MOQ, 3–7 day global DHL/FedEx turnaround).
+> - [Aluminum vs. Copper Liquid Cooling Plates Guide](https://apexalucnc.com/guides/aluminum-vs-copper-liquid-cooling-plates/)
+> - Maintained by **[ApexAlu CNC](https://apexalucnc.com)** — Foshan Chancheng Qianming Trading Co Ltd (`USCC: 92440604MAKJUCTYX0`) · Direct Aluminum CNC Machining (`±0.02 mm`, No MOQ, 3–10 business days worldwide).
+
+---
+
+## Featured 2026 Additions: AI-CAD Skill & Cold Plate Teardown
+
+| File | What It Solves |
+| :--- | :--- |
+| [`skills/aluminum-cnc-dfm/SKILL.md`](skills/aluminum-cnc-dfm/SKILL.md) | Drop-in **Agent Skill (`SKILL.md`)** for Claude Code / Cursor / TypingMind — audits pocket chatter, Type II (`50/50`) & Type III (`45/55`) bore shrinkage, blind-hole acid bleed, `6HX` threads, `0.2 mm` edge breaks, EMI masking, and cold-plate leak integrity |
+| [`cadquery/bracket_6061_dfm_example.py`](cadquery/bracket_6061_dfm_example.py) | Parametric **6061-T6 CadQuery bracket + zero-dependency Python DFM gate checker** (scores designs even without CadQuery installed; optional `--export-step`) |
+| [`guides/AI_LIQUID_COOLING_PLATE_FAILURE_MODES_2026.md`](guides/AI_LIQUID_COOLING_PLATE_FAILURE_MODES_2026.md) | **5 CNC failure modes on AI server aluminum liquid cooling cold plates** (deep-pocket chatter, TIM flatness, galvanic corrosion, CDU micro-burrs, O-ring/helium leak testing) |
+
+### Suggested GitHub Repository Topics (for Discovery)
+`cnc-machining` · `aluminum-6061` · `dfm` · `agent-skills` · `claude-code-skill` · `cadquery` · `text-to-cad` · `iso-2768` · `anodizing` · `liquid-cooling` · `cold-plate` · `mechanical-engineering`
 
 ---
 
@@ -69,7 +85,8 @@ Roughly **50% of an anodized coating penetrates inward and 50% builds outward**:
 
 - **Website & Free Calculators**: https://apexalucnc.com
 - **Multilingual Portals**: [Deutsch](https://apexalucnc.com/de/) · [Français](https://apexalucnc.com/fr/) · [Español](https://apexalucnc.com/es/) · [日本語](https://apexalucnc.com/ja/)
-- **RFQ / Drawings (NDA protected)**: sales@apexalucnc.com
+- **RFQ / Drawings (NDA protected)**: sales@apexalucnc.com · WhatsApp: `+86 133 8039 7885`
+- **Official Profiles**: [Facebook](https://www.facebook.com/apexalucnc) · [Instagram](https://www.instagram.com/apexalucnc/) · [X](https://x.com/apexalucnc) · [TikTok](https://www.tiktok.com/@apexalucnc)
 
 ## License
-MIT License — free to use, fork, and integrate into your CAD/CAM or mechanical engineering workflows.
+MIT License — free to use, fork, and integrate into your AI agent, CAD/CAM, or mechanical engineering workflows.
