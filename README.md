@@ -5,8 +5,11 @@ Open-source **AI Agent Skill (`SKILL.md`)**, **CadQuery parametric DFM checker**
 Built to plug straight into **Claude Code, Cursor, Codex, TypingMind, and CadQuery text-to-CAD workflows** — catching real shop-floor traps before parts go to quoting or scrap.
 
 > **Interactive Browser Calculators & Guides:**
+> - [Hardcoat Anodizing & 6HX Thread Allowance Calculator](https://apexalucnc.com/tools/hardcoat-anodizing-thread-allowance/) *(New — Type II 50/50 & Type III 45/55 bore ID, shaft OD & 6HX pitch-diameter allowance)*
 > - [ISO 2768-mK Tolerance Calculator & Chart](https://apexalucnc.com/tools/iso-2768-tolerance-calculator/)
 > - [Aluminum CNC Weight & Anodizing Bore Allowance Calculator](https://apexalucnc.com/tools/aluminum-weight-anodizing-calculator/)
+> - [5 AI Liquid Cooling Cold Plate CNC Failure Modes (2026 Guide)](https://apexalucnc.com/guides/aluminum-cnc-cold-plate-failure-modes/)
+> - [Blind-Hole Anodizing Acid Bleed Checklist (MIL-A-8625)](https://apexalucnc.com/guides/blind-hole-anodizing-acid-bleed/)
 > - [Aluminum vs. Copper Liquid Cooling Plates Guide](https://apexalucnc.com/guides/aluminum-vs-copper-liquid-cooling-plates/)
 > - Maintained by **[ApexAlu CNC](https://apexalucnc.com)** — Foshan Chancheng Qianming Trading Co Ltd (`USCC: 92440604MAKJUCTYX0`) · Direct Aluminum CNC Machining (`±0.02 mm`, No MOQ, 3–10 business days worldwide).
 
